@@ -46,3 +46,22 @@ class Solution {
         return count;
     }
 }
+
+/*
+class Solution {
+  public int countSubarrays(int[] arr, int l, int r) {
+    // code here
+    int lastAbove = -1, lastInRange = -1, count = 0;
+
+    for (int i = 0; i < arr.length; i++) {
+      if (arr[i] > r)
+        lastAbove = i;
+      else if (arr[i] >= l)
+        lastInRange = i;
+      count += Math.max(0, lastInRange - lastAbove);
+    }
+
+    return count;
+  }
+}
+*/
